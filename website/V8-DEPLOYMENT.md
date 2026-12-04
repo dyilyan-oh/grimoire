@@ -1,0 +1,4 @@
+# Grimoire V8
+Full source based on V7.1. Keep the existing repository root and website/ directory. Replace website contents with this package, keeping any local ignored configuration. Commit and push to main. No Redis or analytics setup changes required. Existing Redis key and API are unchanged. The decorative site counter retains its 1,000 offset; Vercel Analytics measures actual traffic separately. Footer no longer displays baseline wording. 
+New user-supplied photos replace old portraits and office images. Images retain their proportions. Check public pages after deployment, including About, Musings, Contact, and the footer.
+Validation: image references and API JavaScript syntax checked. Full Astro build unavailable in this environment: Node 22.16 is below package requirements and npm offline cache lacks dependencies. Existing dependency lock and Astro config preserved.
